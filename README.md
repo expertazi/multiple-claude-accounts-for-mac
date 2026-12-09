@@ -1,8 +1,11 @@
 # Multiple Claude Accounts for Mac
 
-> **Credit:** this project is based on [**claude-accounts / multi-claude-accounts**](https://github.com/mitchos-a/multi-claude-accounts)
-> by **Mitch Asser**, MIT licensed. All the hard work (how to run a second, independent Claude Desktop as its own
-> Mac app) is his. This is a lightly modified copy. Please star and support his original repo.
+> ## ⚠️ Not my original work: credit to Mitch Asser
+> This is a **modified copy (derivative work)** of
+> [**mitchos-a/multi-claude-accounts**](https://github.com/mitchos-a/multi-claude-accounts) by **Mitch Asser**,
+> used under the MIT License. He created the app and all the hard work (running a second, independent Claude Desktop
+> as its own Mac app). I only made the small changes listed below. Original copyright notice: see [LICENSE](LICENSE).
+> Please star and support his original repo.
 
 Run several Claude Desktop accounts side by side on one Mac. Each account is its own app, with its own sign-in,
 its own Dock icon, and the Claude logo in its own color. Your original Claude is never modified.
