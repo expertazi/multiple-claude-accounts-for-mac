@@ -23,8 +23,8 @@ It relies on how Claude Desktop is put together today, so a Claude update can br
 Needs macOS 13+, Claude Desktop at `/Applications/Claude.app`, and Xcode or the Command Line Tools.
 
 ```bash
-git clone https://github.com/expertazi/multiple-claude-accounts.git
-cd multiple-claude-accounts
+git clone https://github.com/expertazi/multiple-claude-accounts-for-mac.git
+cd multiple-claude-accounts-for-mac
 ./build.sh install
 open "/Applications/Claude Accounts.app"
 ```
